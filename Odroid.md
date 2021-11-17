@@ -1,0 +1,1 @@
+install dkm wireguard package 
